@@ -1,0 +1,133 @@
+.hero-container {
+    width: 100%;
+    height: 100vh;
+    background: radial-gradient(circle at top, #12001f, #05000a);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+  
+  .hero-content {
+    text-align: center;
+    max-width: 900px;
+    padding: 40px;
+    animation: fadeIn 1.2s ease;
+  }
+  
+  .hero-title {
+    font-size: 4rem;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+  }
+  
+  .hero-title span {
+    color: #ff003c;
+    text-shadow: 0 0 30px rgba(255, 0, 60, 0.8);
+  }
+  
+  .hero-title {
+    color: #b38cff;
+    text-shadow: 0 0 40px rgba(143, 43, 255, 0.7);
+  }
+  
+  .hero-slogan {
+    margin-top: 10px;
+    font-size: 1.4rem;
+    color: white;
+    min-height: 40px;
+    animation: glowText 2.5s infinite;
+  }
+  
+  .hero-sub {
+    margin-top: 25px;
+    color: rgba(255,255,255,0.7);
+    line-height: 1.7;
+  }
+  
+  .hero-buttons {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+  }
+  
+  .btn {
+    padding: 14px 36px;
+    border-radius: 30px;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .primary {
+    background: linear-gradient(90deg,#ff003c,#8f2bff);
+    border: none;
+    color: white;
+    box-shadow: 0 0 30px rgba(255,0,60,0.6);
+  }
+  
+  .primary:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 50px rgba(143,43,255,0.8);
+  }
+  
+  .ghost {
+    background: transparent;
+    border: 1px solid rgba(143,43,255,0.6);
+    color: #b38cff;
+  }
+  
+  .ghost:hover {
+    background: rgba(143,43,255,0.15);
+    box-shadow: 0 0 20px rgba(143,43,255,0.5);
+  }
+  
+  /* Animations */
+  
+  @keyframes glowText {
+    0% { text-shadow: 0 0 10px rgba(143,43,255,0.4); }
+    50% { text-shadow: 0 0 30px rgba(255,0,60,0.8); }
+    100% { text-shadow: 0 0 10px rgba(143,43,255,0.4); }
+  }
+  
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @media (max-width: 900px) {
+    .hero-title {
+      font-size: 2.8rem;
+    }
+  
+    .hero-slogan {
+      font-size: 1.1rem;
+    }
+  
+    .hero-sub {
+      font-size: 0.9rem;
+    }
+  
+    .hero-buttons {
+      flex-direction: column;
+      gap: 16px;
+    }
+  
+    .btn {
+      width: 100%;
+      max-width: 280px;
+    }
+  }
+  
+  @media (max-width: 600px) {
+    .hero-title {
+      font-size: 2.2rem;
+      letter-spacing: 1px;
+    }
+  
+    .hero-content {
+      padding: 20px;
+    }
+  }
+    

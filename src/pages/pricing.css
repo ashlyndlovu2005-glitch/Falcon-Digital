@@ -1,0 +1,62 @@
+.pricing-page {
+    min-height: 100vh;
+    background: radial-gradient(circle at top, #120000, #050000);
+    color: white;
+    padding: 90px 60px;
+    text-align: center;
+  }
+  
+  .pricing-page h1 {
+    font-size: 3.5rem;
+    background: linear-gradient(90deg, #ff003c, #ff9900);
+    -webkit-background-clip: text;
+    color: transparent;
+  }
+  
+  .pricing-sub {
+    opacity: 0.75;
+    margin-bottom: 60px;
+  }
+  
+  .pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 40px;
+  }
+  
+  /* Cards */
+  .price-card {
+    background: rgba(255,255,255,0.03);
+    backdrop-filter: blur(20px);
+    border-radius: 22px;
+    padding: 50px 30px;
+    border: 1px solid rgba(255,255,255,0.08);
+    transition: 0.5s ease;
+  }
+  
+  .price-card:hover {
+    transform: translateY(-12px) scale(1.05);
+  }
+  
+  /* Icons */
+  .price-icon {
+    font-size: 3rem;
+    margin-bottom: 20px;
+  }
+  
+  /* Individual Styles */
+  .starter { box-shadow: 0 0 40px rgba(255,0,60,0.3); }
+  .business { box-shadow: 0 0 40px rgba(255,150,0,0.3); }
+  .enterprise { box-shadow: 0 0 40px rgba(255,215,0,0.4); }
+  
+  /* Mobile */
+  @media (max-width: 768px) {
+    .pricing-page {
+      padding: 60px 20px;
+    }
+  
+    .pricing-page h1 {
+      font-size: 2.4rem;
+    }
+  }
+  

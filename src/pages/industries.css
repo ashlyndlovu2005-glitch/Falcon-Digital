@@ -1,0 +1,72 @@
+.industries-page {
+    min-height: 100vh;
+    background: radial-gradient(circle at top, #060014, #010005);
+    color: white;
+    padding: 90px 60px;
+    text-align: center;
+  }
+  
+  .industries-page h1 {
+    font-size: 3.5rem;
+    background: linear-gradient(90deg, #8f00ff, #00c3ff);
+    -webkit-background-clip: text;
+    color: transparent;
+    margin-bottom: 10px;
+  }
+  
+  .industries-sub {
+    opacity: 0.75;
+    margin-bottom: 70px;
+  }
+  
+  .industries-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 40px;
+  }
+  
+  /* Cards */
+  .industry-card {
+    padding: 50px 30px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.03);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255,255,255,0.08);
+    transition: 0.5s ease;
+    position: relative;
+  }
+  
+  .industry-card svg {
+    font-size: 3rem;
+    margin-bottom: 20px;
+  }
+  
+  .industry-card h3 {
+    font-size: 1.6rem;
+  }
+  
+  .industry-card span {
+    opacity: 0.75;
+  }
+  
+  .industry-card:hover {
+    transform: translateY(-12px) scale(1.05);
+  }
+  
+  /* Glow Colors */
+  .edu:hover { box-shadow: 0 0 50px #8f00ff; }
+  .finance:hover { box-shadow: 0 0 50px #00ff99; }
+  .retail:hover { box-shadow: 0 0 50px #ff8c00; }
+  .health:hover { box-shadow: 0 0 50px #ff004c; }
+  
+  /* Mobile */
+  @media (max-width: 768px) {
+    .industries-page {
+      padding: 60px 20px;
+    }
+  
+    .industries-page h1 {
+      font-size: 2.4rem;
+    }
+  }
+  

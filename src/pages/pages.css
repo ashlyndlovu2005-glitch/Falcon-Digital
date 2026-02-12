@@ -1,0 +1,126 @@
+/* ===== Global Page Base ===== */
+.page {
+  min-height: 100vh;
+  padding: 90px 60px;
+  color: white;
+  overflow-x: hidden;
+  animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.page h1 {
+  font-size: 3.5rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.page p {
+  opacity: 0.8;
+  max-width: 600px;
+}
+
+/* ===== Cards ===== */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+  margin-top: 50px;
+}
+
+.card {
+  padding: 30px;
+  border-radius: 16px;
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.08);
+  backdrop-filter: blur(20px);
+  position: relative;
+  overflow: hidden;
+  transition: 0.4s ease;
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, transparent, rgba(255,0,200,0.2), transparent);
+  opacity: 0;
+  transition: 0.4s;
+}
+
+.card:hover::before {
+  opacity: 1;
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 0 40px rgba(255,0,200,0.35);
+}
+
+/* ===== SERVICES ===== */
+.services {
+  background: radial-gradient(circle at top left, #190018, #040006);
+}
+
+.services h1 {
+  background: linear-gradient(90deg, #ff004c, #ff8cff);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+/* ===== AI ===== */
+.ai {
+  background: radial-gradient(circle at top, #00101c, #000409);
+}
+
+.ai h1 {
+  background: linear-gradient(90deg, #00eaff, #7a00ff);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+/* ===== PRICING ===== */
+.pricing {
+  background: radial-gradient(circle at top, #140000, #050000);
+}
+
+.pricing .card {
+  border: 1px solid rgba(255,50,50,0.3);
+}
+
+/* ===== INDUSTRIES ===== */
+.industries {
+  background: radial-gradient(circle at top, #060014, #020006);
+}
+
+.industries .card:hover {
+  box-shadow: 0 0 50px rgba(140,0,255,0.6);
+}
+
+/* ===== CONTACT ===== */
+.contact {
+  background: radial-gradient(circle at top, #020008, #000);
+  text-align: center;
+}
+
+.contact .card {
+  margin-top: 50px;
+  font-size: 1.2rem;
+  letter-spacing: 1px;
+  border: 1px solid rgba(0,255,255,0.4);
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 768px) {
+  .page {
+    padding: 60px 20px;
+  }
+
+  .page h1 {
+    font-size: 2.3rem;
+  }
+}

@@ -1,0 +1,78 @@
+.services-page {
+    min-height: 100vh;
+    background: radial-gradient(circle at top, #120014, #050007);
+    color: white;
+    padding: 80px 60px;
+  }
+  
+  .services-hero {
+    text-align: center;
+    margin-bottom: 80px;
+  }
+  
+  .services-hero h1 {
+    font-size: 4rem;
+    font-weight: 800;
+    background: linear-gradient(90deg, #ff003c, #8f00ff);
+    -webkit-background-clip: text;
+    color: transparent;
+    animation: glowPulse 3s infinite alternate;
+  }
+  
+  .services-hero p {
+    opacity: 0.75;
+    margin-top: 15px;
+  }
+  
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 40px;
+  }
+  
+  .service-card {
+    position: relative;
+    padding: 40px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.03);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255,255,255,0.08);
+    transition: 0.5s ease;
+    overflow: hidden;
+  }
+  
+  .service-card h3 {
+    font-size: 1.6rem;
+    margin-bottom: 10px;
+  }
+  
+  .service-card span {
+    opacity: 0.7;
+  }
+  
+  .service-card:hover {
+    transform: translateY(-12px) scale(1.06);
+  }
+  
+  /* Glows */
+  .glow-red:hover { box-shadow: 0 0 50px #ff003c; }
+  .glow-purple:hover { box-shadow: 0 0 50px #9b00ff; }
+  .glow-blue:hover { box-shadow: 0 0 50px #00c3ff; }
+  .glow-pink:hover { box-shadow: 0 0 50px #ff4fd8; }
+  
+  @keyframes glowPulse {
+    from { filter: drop-shadow(0 0 10px #ff003c); }
+    to { filter: drop-shadow(0 0 30px #8f00ff); }
+  }
+  
+  /* Mobile */
+  @media (max-width: 768px) {
+    .services-page {
+      padding: 60px 20px;
+    }
+  
+    .services-hero h1 {
+      font-size: 2.5rem;
+    }
+  }
+  

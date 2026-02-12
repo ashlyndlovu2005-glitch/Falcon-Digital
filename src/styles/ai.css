@@ -1,0 +1,102 @@
+.ai-section {
+    min-height: 100vh;
+    padding: 80px 60px;
+    background: radial-gradient(circle at top, #020d18, #00040a);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .ai-section h2 {
+    font-size: 3.5rem;
+    background: linear-gradient(90deg, #00eaff, #7a00ff);
+    -webkit-background-clip: text;
+    color: transparent;
+    margin-bottom: 15px;
+    animation: aiGlow 3s infinite alternate;
+  }
+  
+  .ai-sub {
+    max-width: 700px;
+    text-align: center;
+    opacity: 0.8;
+    margin-bottom: 60px;
+  }
+  
+  /* Grid */
+  .ai-grid {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+  }
+  
+  /* Cards */
+  .ai-card {
+    background: rgba(255,255,255,0.03);
+    backdrop-filter: blur(20px);
+    border-radius: 18px;
+    padding: 40px;
+    border: 1px solid rgba(0,255,255,0.15);
+    position: relative;
+    overflow: hidden;
+    transition: 0.5s ease;
+  }
+  
+  .ai-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(120deg, transparent, rgba(0,255,255,0.2), transparent);
+    opacity: 0;
+    transition: 0.5s;
+  }
+  
+  .ai-card:hover::before {
+    opacity: 1;
+  }
+  
+  .ai-card:hover {
+    transform: translateY(-12px) scale(1.05);
+    box-shadow: 0 0 60px rgba(0,255,255,0.5);
+  }
+  
+  .ai-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    color: #00eaff;
+  }
+  
+  .ai-card p {
+    opacity: 0.8;
+  }
+  
+  /* Animations */
+  @keyframes aiGlow {
+    from { filter: drop-shadow(0 0 10px #00eaff); }
+    to { filter: drop-shadow(0 0 30px #7a00ff); }
+  }
+  
+  /* Netflix-style wide screens */
+  @media (min-width: 1200px) {
+    .ai-grid {
+      grid-template-columns: repeat(4, 1fr);
+    }
+  }
+  
+  /* Mobile */
+  @media (max-width: 768px) {
+    .ai-section {
+      padding: 60px 20px;
+    }
+  
+    .ai-section h2 {
+      font-size: 2.2rem;
+    }
+  
+    .ai-card {
+      padding: 30px;
+    }
+  }
+  
