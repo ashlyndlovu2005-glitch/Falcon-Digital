@@ -215,6 +215,33 @@ nav a:hover {
     border-radius: 8px;
   }
 }
+/* ===== Ultra-small phones (250–320px) ===== */
+@media (max-width: 360px) {
+  .close-btn {
+    position: fixed;
+    top: 8px;
+    right: 8px;
+    z-index: 2000;
+    padding: 10px;
+    font-size: 0.8rem;
+    background: rgba(255, 0, 60, 0.25);
+    border-radius: 10px;
+  }
+
+  .sidebar {
+    padding-top: 60px; /* make room for close button */
+  }
+
+  nav {
+    gap: 12px;
+  }
+
+  nav a {
+    padding: 10px 12px;
+    font-size: 0.8rem;
+  }
+}
+
 
 /* Prevent horizontal scrolling on tiny phones */
 html, body {
